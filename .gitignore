@@ -1,0 +1,9 @@
+libsysutil/obj/
+libsysutil/bin/
+libsysutil/lib/
+*.d
+*.o
+*.a
+*.so
+*~
+*.swp
